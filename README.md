@@ -33,7 +33,33 @@ Built as a **2023–2024 senior design project at Bilkent University** (CS 491/4
 
 Similarity results give instructors evidence to review alongside the submitted work.
 
-<!-- Add real application screenshots here when available. See docs/SCREENSHOTS.md. -->
+## A look inside CODED
+
+Screenshots from the original application.
+
+### AI lab tutor
+
+![CODED chatbot breaking a Python lab problem into steps, with guidance on loops, validation, and edge cases](docs/images/lab-tutor.png)
+
+The tutor breaks a Python lab problem into steps and edge cases without supplying a complete code listing.
+
+<details>
+<summary><strong>Lab workspace and submission status</strong></summary>
+
+![CODED lab page with assignment instructions, chatbot and code-analysis links, deadlines, and submission details](docs/images/lab-workspace.png)
+
+Lab instructions, access to tutoring and code analysis, deadlines, and submission status in one place.
+
+</details>
+
+<details>
+<summary><strong>Original landing page</strong></summary>
+
+![Original CODED landing page welcoming users to their virtual lab tutor](docs/images/landing-page.png)
+
+The original landing page introduces CODED as a virtual lab tutor. The browser capture shows the retired deployment.
+
+</details>
 
 ## From assignment to feedback
 
@@ -84,7 +110,8 @@ backend/coded/               Spring Boot application and Maven build
   src/main/java/             Controllers, services, models, repositories
   src/main/resources/        Environment-based application configuration
   src/test/java/             Backend tests
-docs/SCREENSHOTS.md          Suggested images for the project showcase
+docs/images/                Screenshots from the original application
+docs/SCREENSHOTS.md          Screenshot descriptions and provenance
 .env.example                 Blank template for private local settings
 ```
 
