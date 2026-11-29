@@ -1,0 +1,64 @@
+/* style.css */
+.bubbles-container {
+    position: absolute; /* Adjust if your layout requires differently */
+    right: 0;
+    top: 0;
+    z-index: 1000; /* Ensure it's above other content */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Align bubbles to the right */
+}
+
+
+
+.bubble {
+    position: relative; /* Keeps bubble in the flow, positioned relative to its normal position */
+    min-width: 200px;
+    margin-top: 20px; /* Increased space above each bubble */
+    margin-bottom: 20px; /* Optionally, add bottom margin for spacing */
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.5s ease;
+    width: auto; /* Or fixed width, depending on your design */
+    max-width: 300px; /* Prevents the bubble from getting too wide */
+}
+
+.bubble:last-child {
+    margin-bottom: 0;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+
+.moving {
+    animation: bounce 2s infinite;
+}
+
+/* Bubble.css */
+.bubble.dark-mode {
+    background-color: #000; /* Dark background for dark mode */
+    color: #fff; /* White text for dark mode */
+  }
+  
+  .edge-highlight.dark-mode {
+    /* Subtle glow effect for dark mode */
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5), 
+                0 0 16px rgba(255, 255, 255, 0.3), 
+                0 0 24px rgba(255, 255, 255, 0.2);
+  }
+  
+  .line-highlight {
+    background-color: rgba(255, 255, 0, 0.3); /* Yellow background for highlighted lines */
+}
+

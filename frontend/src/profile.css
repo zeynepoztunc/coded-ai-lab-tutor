@@ -1,0 +1,23 @@
+.custom-footer {
+    background-color: white;
+}
+.custom-strong {
+    color: #3c76ad !important;
+    font-weight: bold;
+    /* Other custom styles */
+}
+.custom-heading {
+    color: #3c76ad !important;  /* Custom color */
+    font-family: 'Raleway, Helvetica';  /* Custom font-family */
+    font-weight: bold;  /* Bold text */
+    font-size: 1.5rem;  /* Larger font size */
+    /* Add any other styles you need */
+}
+.parent-class .custom-heading {
+    color: #C307F9;
+    font-family: 'Raleway', "Helvetica";
+}
+.custom-card-header-py-3{
+    color: #C307F9;
+    font-family: 'Raleway', "Helvetica";
+}

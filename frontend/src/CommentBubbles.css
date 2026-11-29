@@ -1,0 +1,105 @@
+
+.commentbubbles-container {
+    position: absolute;
+    right: 20px;
+    top: 100px;
+    width: 300px; /* Adjust width as needed */
+    maxHeight: 500px; /* Adjust based on the available space */
+    overflow-y: auto; /* Enables vertical scrolling */
+    overflow-x: hidden; /* Hides horizontal scrollbar */
+  }
+
+.commentbubble {
+    position: relative; /* Keeps bubble in the flow, positioned relative to its normal position */
+    min-width: 200px;
+    margin-top: 20px; /* Increased space above each bubble */
+    margin-bottom: 20px; /* Optionally, add bottom margin for spacing */
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.5s ease;
+    width: auto; /* Or fixed width, depending on your design */
+    max-width: 300px; /* Prevents the bubble from getting too wide */
+}
+.comment-bubbles-sidebar {
+    position: fixed;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 300px; /* Adjust the width as needed */
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: #f5f5f5; /* Optional: for better visibility */
+    padding: 10px;
+  }
+  .comment-bubbles-sidebar.dark {
+    position: fixed;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 300px; /* Adjust the width as needed */
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: #333; /* Dark background for better visibility in dark mode */
+    color: #fff; /* Light text color for readability */
+    padding: 10px;
+    border-left: 1px solid #555; /* Optional: adds a slight border for visual separation */
+  }
+  
+.commentbubble:last-child {
+    margin-bottom: 0;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+
+.moving {
+    animation: bounce 2s infinite;
+}
+
+/* Bubble.css */
+.commentbubble.dark-mode {
+    background-color: #000; /* Dark background for dark mode */
+    color: #fff; /* White text for dark mode */
+  }
+  
+  .edge-highlight.dark-mode {
+    /* Subtle glow effect for dark mode */
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5), 
+                0 0 16px rgba(255, 255, 255, 0.3), 
+                0 0 24px rgba(255, 255, 255, 0.2);
+  }
+  
+  .line-highlight {
+    background-color: rgba(255, 255, 0, 0.3); /* Yellow background for highlighted lines */
+}
+
+.chic-textarea {
+    width: 100%; /* Full width */
+    padding: 10px; /* Comfortable padding */
+    margin-top: 10px; /* Spacing from the preceding element */
+    border: 2px solid #ccc; /* Subtle border */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Soft shadow for depth */
+    resize: vertical; /* Allow vertical resize only */
+    font-size: 14px; /* Legible text size */
+    color: #333; /* Dark text for readability */
+    background-color: #f8f8f8; /* Light background */
+    transition: border-color 0.3s ease-in-out; /* Smooth transition for focus */
+  }
+  
+  .chic-textarea:focus {
+    border-color: #007bff; /* Highlight color when focused */
+    outline: none; /* Remove default focus outline */
+  }
+  

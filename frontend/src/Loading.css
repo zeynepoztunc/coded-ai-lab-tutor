@@ -1,0 +1,36 @@
+
+.loading-main-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('assets/img/chatbot/background.gif');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  
+  .loading-container {
+    width: 75vh;
+    padding: 4vh;
+    border-radius: 2vh;
+    box-shadow: 0 2vh 4vh rgba(0,0,0,0.1);
+    background-color: white;
+  }
+
+
+  /* .not-found-button {
+    width: 100%;
+    padding: 1.5vh;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 1vh;
+    cursor: pointer;
+  }
+
+  .not-found-button:hover {
+    background-color: #0056b3;
+  } */
+  
+  

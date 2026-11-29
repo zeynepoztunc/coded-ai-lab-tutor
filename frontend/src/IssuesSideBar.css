@@ -1,0 +1,125 @@
+/* Sidebar styles */
+.sidebar {
+    height: 100%; /* Full viewport height */
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: width 0.5s, transform 0.3s;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-x: hidden;
+    overflow-y: hidden;
+  }
+  
+  
+  .sidebar-section {
+    margin-top: 1vh;
+  }
+  
+  .sidebar-title-container
+  {
+    padding-top: 10vh;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: adds a shadow to distinguish the fixed section */
+    z-index: 2; /* Ensure it's above the scrollable content */
+  }
+  
+  .sidebar-title {
+    font-size: 18px;
+    text-align: center  !important; 
+    font-weight: bold;
+    margin-top: 10px;
+    color: black; /* White color for the title */
+  }
+  
+  
+  
+  .new-chat-button {
+    padding: 10px 20px; /* Increased padding for a larger button */
+    background-color:  #333; /* Base color */
+    color: white;
+    border: none;
+    width: 95%;
+    margin-left: 5px;
+    margin-top: 20px;
+    border-radius: 8px; /* More rounded corners */
+    cursor: pointer;
+    font-size: 0.8em;
+    display: flex; /* Aligns icon and text */
+    align-items: center; /* Centers items vertically */
+    justify-content: center; /* Centers items horizontally */
+    font-weight: bold; /* Bold text */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Subtle text shadow */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25); /* Box shadow for depth */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease; /* Smooth transitions for interactive effects */
+  }
+  
+  
+  .new-chat-button .anticon {
+    margin-right: 8px; /* Spacing between icon and text */
+    font-size: 20px; /* Larger font size for the icon */
+  }
+  
+  .new-chat-button:hover {
+    background-color: #C307F9; /* Darker shade for hover */
+    transform: translateY(-2px); /* Slight lift on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Larger shadow on hover for a "lifting" effect */
+  }
+  
+  .new-chat-button:active {
+    transform: translateY(1px); /* Subtle "push" effect on click */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Smaller shadow on click */
+  }
+  
+  .section-title {
+    color: #fff; /* Adjust color as needed */
+    padding: 10px 0;
+  }
+  
+  .chat-list-container {
+    margin-top: 1vh; /* Adjust based on the height of the sidebar-header */
+    overflow-y: auto;
+    height: calc(100vh - 120px); /* Adjust height considering header and new chat button */
+    padding: 0 0;
+    font-size: 0.9em;
+  }
+  
+  .chat-list-item {
+    cursor: pointer;
+    color: black; /* Default text color */
+    background-color: white; /* Default background */
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition for hover and selection */
+    margin: 1vh 1vh; /* Spacing between chat items */
+    display: flex; /* Aligns icon and text */
+    align-items: center; /* Centers items vertically */
+    justify-content: left; /* Centers items horizontally */
+    font-weight: bold; /* Bold text */
+    border-bottom: 1px solid #C307F9 /* Adds a light border to each item */
+  }
+  
+  .chat-title-text {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis; /* Ensures text does not overflow container */
+  }
+  
+  .delete-icon {
+    color: #ff4d4f;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+  
+  
+  .chat-list-item.active {
+    background-color: black; /* Example: Light grey background for active chat */
+    font-weight: bold;
+    color:white;
+  }
+  
+  

@@ -1,0 +1,101 @@
+/* Ensure the main container covers the entire viewport and applies the background image */
+.two-fa-main-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('assets/img/chatbot/background.gif');
+  background-size: cover;
+  background-position: center;
+}
+
+
+.two-fa-container {
+  width: 75vh;
+  padding: 4vh;
+  border-radius: 2vh;
+  box-shadow: 0 2vh 4vh rgba(0,0,0,0.1);
+  background-color: white;
+}
+
+.two-fa-form h2 {
+  margin-bottom: 2vh;
+  font-family: 'Circular', sans-serif, Arial, Helvetica;
+  font-size: 2.0rem;
+  font-weight: normal;
+  text-align: center;
+}
+
+.inputs-container {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin: 2vh 0;
+}
+
+
+.two-fa-input {
+  flex: 1;
+  margin: 0 1vh;
+  width: 5vh;
+  height: 5vh;
+  text-align: center;
+  font-size: 1rem;
+  border: 0.2vh solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.3s;
+}
+
+/* Button styling for actions */
+.two-fa-button {
+  width: 100%;
+  padding: 1.5vh;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 1vh;
+  cursor: pointer;
+}
+
+/* Hover effect for the button for interactivity feedback */
+.two-fa-button:hover {
+  background-color: #0056b3;
+}
+
+/* Error or status message styling */
+.status-message {
+  margin-top: 2vh;
+  padding: 2vh;
+  color: #d9534f;
+  text-align: center;
+}
+
+
+.two-fa-description p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    text-align: justify;
+    margin-bottom: 1vh;
+}
+
+.two-fa-description {
+    margin: 0.2vh 0;
+    padding: 1vh;
+    background-color: white;
+    border-radius: 1vh;
+}
+
+.two-fa-important {
+  color: red;
+  font-weight: bold;
+}
+
+.status-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 15vh;
+    margin-top: 1vh;
+}

@@ -1,0 +1,51 @@
+/* src/FeedbackPage.css */
+
+.feedback-body {
+    background-color: #f5f5f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.feedback-container {
+    padding-top: 50px;
+}
+
+.feedback-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.feedback-card h1, .feedback-card h2 {
+    color: #333;
+}
+
+.feedback-card-body {
+    background-color: #ffffff;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+.feedback-card-body p {
+    font-size: 16px;
+    color: #555;
+}
+
+.feedback-card-body strong {
+    color: #222;
+    font-weight: 600;
+}
+
+.feedback-chic-button {
+    background-color: #4a4e69;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.feedback-chic-button:hover {
+    background-color: #9a8c98;
+}

@@ -1,0 +1,43 @@
+.profile-section {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    background-color: white;
+    border: 2px solid #C307F9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.profile-section:hover {
+    transform: translateY(-5px);
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 50px; /* Set the size of the profile picture */
+    height: 50px; /* Maintain the aspect ratio */
+    border-radius: 50%; /* Makes the image round */
+    margin-right: 10px; /* Space between image and text */
+}
+
+.name-id-container {
+    display: flex;
+    flex-direction: column; /* Stacks the name and ID vertically */
+}
+
+.profile-name {
+    font-size: 14px;
+    color: #3c76ad;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.profile-id {
+    font-size: 12px;
+    color: #3c76ad;
+}

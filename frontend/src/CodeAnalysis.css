@@ -1,0 +1,64 @@
+/* Container holding the code and the explanation bubble */
+.code-explanation-container {
+  display: flex;
+  flex-direction: row;
+  transition: margin-left 0.5s ease;
+}
+
+/* The code block section */
+.code-block {
+  flex-grow: 1;
+  transition: margin-left 0.5s ease;
+}
+
+.line-hover-effect:hover {
+  cursor: pointer;
+  background-color: rgba(255, 0, 0, 0.4); /* Slightly darker to indicate hover */
+}
+
+.code-highlight {
+  background: linear-gradient(to right, rgba(195, 7, 249, 0.4), rgba(234, 56, 193, 0.4), rgba(251, 143, 139, 0.4));
+  color: #ffffff;
+  box-shadow: 0px 0px 8px 7px rgba(0, 0, 0, 0.2);
+  border-radius: 13px;
+  border-width: 3px;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+
+
+/* Style.css */
+/* Styling for the selected bubble with an enhanced glow effect */
+.edge-highlight {
+  border: 5px solid rgba(234, 56, 193, 0.8);
+  box-shadow: 
+    0 0 15px 5px rgba(195, 7, 249, 0.8), 
+    0 0 20px 5px rgba(234, 56, 193, 0.8), 
+    0 0 25px 5px rgba(251, 143, 139, 0.8);
+}
+
+/* Applies only to bubbles not selected, giving a subtle glow in dark mode */
+.bubble.dark-mode:not(.edge-highlight) {
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+/* Styling for lines related to the active issue or hovered over */
+.line-glow {
+  background-image: linear-gradient(to right, rgba(195, 7, 249, 0.4), rgba(234, 56, 193, 0.4), rgba(251, 143, 139, 0.4));
+  color: #ffffff !important; /* Ensure the text color is white */
+  box-shadow: 0 0 8px rgba(251, 143, 139, 0.6);
+}
+
+.line-highlight {
+  background-color: rgba(255, 0, 0, 0.3) !important; /* Important to override default styling */
+}
+
+
+.code-explanation-container {
+    margin: 0 auto; /* Center horizontally */
+    display: flex; /* Using flexbox to center children */
+    justify-content: center; /* Center children horizontally in the flex container */
+    align-items: center; /* Center children vertically in the flex container */
+}
+
+

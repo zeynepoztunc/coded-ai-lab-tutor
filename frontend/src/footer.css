@@ -1,0 +1,44 @@
+.custom-footer {
+  background-color: #f0f0f0;
+}
+
+.custom-footer__logo-image {
+  max-width: 40px;
+  height: auto;
+}
+
+.custom-footer__description {
+  margin-bottom: 20px;
+}
+
+.custom-footer__heading {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.custom-footer__links a {
+  color: #555;
+  text-decoration: none;
+}
+
+.custom-footer__links a:hover {
+  text-decoration: underline;
+}
+
+.custom-footer__tos {
+  color: #777;
+}
+
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+  .col-md-4 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+.custom-footer__logo span {
+    font-weight: bold;
+}
