@@ -13,3 +13,7 @@ The screenshots illustrate the original application, not a currently running dep
 The lab workspace includes access to code analysis but does not show analysis results. These images do not show an instructor dashboard, test execution results, or similarity results.
 
 If more screenshots become available, useful additions would be code analysis with highlighted issues, an instructor's submission overview, and test-runner or similarity results. Use demo data and omit credentials or personal student information.
+
+## Logo
+
+`images/coded-logo.png` is the original pink-gradient avatar downloaded directly from the [coded-ai GitHub organization](https://github.com/coded-ai), used unchanged at the top of the README.

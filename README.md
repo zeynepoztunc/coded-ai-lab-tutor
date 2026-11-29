@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="frontend/public/assets/img/brands/blue_logo.png" alt="CODED logo" width="88">
+  <img src="docs/images/coded-logo.png" alt="CODED pink-gradient logo" width="88">
 </p>
 
 <h1 align="center">CODED · AI Lab Tutor</h1>
