@@ -11,8 +11,7 @@
 <p align="center">
   <a href="https://coded-ai.github.io/coded.github.io/">Project website</a> ·
   <a href="https://coded-inc.gitbook.io/documentation-students">Student guide</a> ·
-  <a href="https://coded-inc.gitbook.io/documentation-instructors">Instructor guide</a> ·
-  <a href="https://coded-ai.github.io/coded.github.io/#reports">Academic reports</a>
+  <a href="https://coded-inc.gitbook.io/documentation-instructors">Instructor guide</a>
 </p>
 
 **Innovation Award — Bilkent University CS Fair 2024.** [Project announcement](https://coded-ai.github.io/coded.github.io/#hero)
@@ -42,7 +41,7 @@ Similarity results give instructors evidence to review alongside the submitted w
 
 **Instructors and TAs** organize courses and sections, publish labs, configure tests, review submissions and similarity reports, and provide grades and feedback. Dashboards bring lab activity and results together for review.
 
-The team refined these workflows through lab observations and student interviews in **CS115, CTIS151, and CTIS152**. The reports document requirements, interface designs, functional tests, and user acceptance scenarios; they are available through the project's [academic reports page](https://coded-ai.github.io/coded.github.io/#reports).
+The team refined these workflows through lab observations and student interviews in **CS115, CTIS151, and CTIS152**.
 
 ## Architecture
 
@@ -180,18 +179,6 @@ CODED was developed by five Bilkent University students:
 **Innovation expert:** Bora Güngören
 
 This is a team project. The fresh Git history preserves the portfolio snapshot, not the original distribution of contributions.
-
-## Reports and documentation
-
-The project was documented across three stages:
-
-- **Analysis and Requirements Report — December 2023:** problem definition, user roles, use cases, and early interface designs.
-- **Detailed Design Report — March 2024:** subsystem decomposition, deployment and data design, and planned tests.
-- **Final Report — May 2024:** implementation, final architecture, test cases and results, and future work.
-
-Find these alongside the specification and demo presentations on the [project website](https://coded-ai.github.io/coded.github.io/#reports). Report access is managed there; the reports are not redistributed in this repository.
-
-Original user documentation: [students](https://coded-inc.gitbook.io/documentation-students) · [instructors](https://coded-inc.gitbook.io/documentation-instructors).
 
 ## About this archive
 
