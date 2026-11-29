@@ -9,12 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://coded-ai.github.io/coded.github.io/">Project website</a> ·
-  <a href="https://coded-inc.gitbook.io/documentation-students">Student guide</a> ·
-  <a href="https://coded-inc.gitbook.io/documentation-instructors">Instructor guide</a>
+  <a href="https://coded-ai.github.io/coded.github.io/">Project website</a>
 </p>
 
-**Innovation Award — Bilkent University CS Fair 2024.** [Project announcement](https://coded-ai.github.io/coded.github.io/#hero)
+**Innovation Award — Bilkent University CS Fair 2024.**
 
 CODED is a web application for students, instructors, teaching assistants, and tutors in university programming labs. It brings AI tutoring, code quality feedback, automated testing, and similarity checking into the same course and assignment workflow.
 
